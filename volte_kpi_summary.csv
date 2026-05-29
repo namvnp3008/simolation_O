@@ -1,0 +1,9 @@
+Metric,Value
+Generated Packets,17334.0
+Received Packets,17145.0
+Dropped Packets,189.0
+Packet Loss Rate (%),1.0903
+Average Delay (ms),20.07
+Average Jitter (ms),3.41
+Average Throughput (kbps),425.16
+MOS,4.329
